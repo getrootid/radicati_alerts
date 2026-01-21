@@ -1,0 +1,5 @@
+name: Radicati Alerts
+type: module
+core_version_requirement: ^8 || ^9 || ^10 || ^11
+description: 'Provides necessary code to allow the Radicati Alerts system to function.'
+package: 'radicati'
